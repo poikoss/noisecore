@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Noisecore - Premium Audio Technology</title>
+    <meta name="description" content="Noisecore premium audio: headphones, earbuds and speakers with active noise cancelling." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: { primary: "#1a1a1a", secondary: "#404040" },
+            borderRadius: {
+              none: "0px",
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              xl: "20px",
+              "2xl": "24px",
+              "3xl": "32px",
+              full: "9999px",
+              button: "8px",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :where([class^="ri-"])::before { content: "\f3c2"; }
+      .custom-range::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      background: #1a1a1a;
+      border-radius: 50%;
+      cursor: pointer;
+      }
+      .custom-range::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      background: #1a1a1a;
+      border-radius: 50%;
+      cursor: pointer;
+      border: none;
+      }
+      .custom-range {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 4px;
+      background: #0455f9;
+      border-radius: 5px;
+      outline: none;
+      }
+      input[type="number"]::-webkit-inner-spin-button,
+      input[type="number"]::-webkit-outer-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+      }
+      .custom-checkbox {
+      display: none;
+      }
+      .custom-checkbox-label {
+      position: relative;
+      padding-left: 30px;
+      cursor: pointer;
+      }
+      .custom-checkbox-label:before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 20px;
+      height: 20px;
+      border: 2px solid #d1d5db;
+      border-radius: 4px;
+      background-color: white;
+      }
+      .custom-checkbox:checked + .custom-checkbox-label:before {
+      background-color: #1a1a1a;
+      border-color: #1a1a1a;
+      }
+      .custom-checkbox:checked + .custom-checkbox-label:after {
+      content: '';
+      position: absolute;
+      left: 7px;
+      top: 3px;
+      width: 6px;
+      height: 11px;
+      border: solid white;
+      border-width: 0 2px 2px 0;
+      transform: rotate(45deg);
+      }
+      .toggle-switch {
+      position: relative;
+      display: inline-block;
+      width: 50px;
+      height: 24px;
+      }
+      .toggle-switch input {
+      opacity: 0;
+      width: 0;
+      height: 0;
+      }
+      .toggle-slider {
+      position: absolute;
+      cursor: pointer;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: #e5e7eb;
+      transition: .4s;
+      border-radius: 34px;
+      }
+      .toggle-slider:before {
+      position: absolute;
+      content: "";
+      height: 18px;
+      width: 18px;
+      left: 3px;
+      bottom: 3px;
+      background-color: white;
+      transition: .4s;
+      border-radius: 50%;
+      }
+      input:checked + .toggle-slider {
+      background-color: #1a1a1a;
+      }
+      input:checked + .toggle-slider:before {
+      transform: translateX(26px);
+      }
+      .product-card:hover .quick-view {
+      opacity: 1;
+      }
+      .membership-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .membership-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+      .sound-wave {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 50px;
+      }
+      .sound-wave span {
+      display: inline-block;
+      width: 3px;
+      margin: 0 2px;
+      background-color: #1a1a1a;
+      animation: sound-wave-animation 1.2s infinite ease-in-out;
+      }
+      .sound-wave span:nth-child(1) { animation-delay: 0.0s; height: 10px; }
+      .sound-wave span:nth-child(2) { animation-delay: 0.1s; height: 15px; }
+      .sound-wave span:nth-child(3) { animation-delay: 0.2s; height: 20px; }
+      .sound-wave span:nth-child(4) { animation-delay: 0.3s; height: 25px; }
+      .sound-wave span:nth-child(5) { animation-delay: 0.4s; height: 30px; }
+      .sound-wave span:nth-child(6) { animation-delay: 0.5s; height: 35px; }
+      .sound-wave span:nth-child(7) { animation-delay: 0.6s; height: 30px; }
+      .sound-wave span:nth-child(8) { animation-delay: 0.7s; height: 25px; }
+      .sound-wave span:nth-child(9) { animation-delay: 0.8s; height: 20px; }
+      .sound-wave span:nth-child(10) { animation-delay: 0.9s; height: 15px; }
+      .sound-wave span:nth-child(11) { animation-delay: 1.0s; height: 10px; }
+      @keyframes sound-wave-animation {
+      0%, 100% {
+      transform: scaleY(1);
+      }
+      50% {
+      transform: scaleY(1.5);
+      }
+      }
+      section[id] { scroll-margin-top: 72px; }
+      /* Phones: the full header did not fit (504px on a 390px screen), so the
+         cart and menu buttons were off-screen. Collapse search to its icon. */
+      @media (max-width: 639px) {
+        .nc-search input { width: 2.5rem !important; padding-right: 0; color: transparent; cursor: pointer; }
+        .nc-search input::placeholder { color: transparent; }
+        .nc-search:focus-within { position: static; }
+        .nc-search:focus-within input {
+          position: absolute; left: 1rem; right: 1rem; top: 50%; transform: translateY(-50%);
+          width: auto !important; color: inherit; cursor: text; z-index: 2; background: #fff;
+          box-shadow: 0 4px 12px rgba(0,0,0,.08);
+        }
+        .nc-search:focus-within input::placeholder { color: #9ca3af; }
+        .nc-search:focus-within > div:nth-child(2) { left: 1.75rem; z-index: 3; }
+        header .container > div:last-child > * + * { margin-left: 0.5rem !important; }
+      }
+    </style>
+  </head>
+  <body class="bg-gray-200 font-sans">
+    <header class="bg-black-sm sticky top-0 z-50">
+      <div
+        class="container mx-auto px-4 py-4 flex items-center justify-between"
+      >
+        <a
+          href="#home"
+          class="relative text-3xl font-sans font-bold tracking-tighter uppercase text-primary flex items-center"
+          style="letter-spacing: -0.05em;"
+        >
+          <div class="absolute -left-1 -top-1 w-[120%] h-[120%] opacity-10">
+            <div class="relative w-full h-full">
+              <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 border-[3px] border-primary transform rotate-45"
+              ></div>
+              <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 border-[3px] border-primary transform -rotate-45"
+              ></div>
+              <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 border-[3px] border-primary rounded-full"
+              ></div>
+            </div>
+          </div>
+          <span class="relative">NOISECORE</span>
+        </a>
+        <nav class="hidden md:flex items-center space-x-8">
+          <a href="#home" data-nav="home" class="text-primary font-medium border-b-2 border-primary"
+            >Home</a
+          >
+          <a href="#products" data-nav="products" class="text-gray-600 hover:text-primary transition-colors"
+            >Products</a
+          >
+          <a href="#about" data-nav="about" class="text-gray-600 hover:text-primary transition-colors"
+            >About</a
+          >
+          <a href="#deals" data-nav="deals" class="text-gray-600 hover:text-primary transition-colors"
+            >Deals</a
+          >
+          <a href="#membership" data-nav="membership" class="text-gray-600 hover:text-primary transition-colors"
+            >Membership</a
+          >
+        </nav>
+        <div class="flex items-center space-x-4">
+          <div class="relative group nc-search">
+            <input
+              type="text"
+              aria-label="Search products"
+              placeholder="Search products..."
+              class="pl-10 pr-4 py-2 rounded-full bg-gray-100 text-sm focus:outline-none focus:ring-2 focus:ring-primary/20 w-40 md:w-60 transition-all duration-300 focus:w-72"
+              id="searchInput"
+            />
+            <div
+              class="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center text-gray-400"
+            >
+              <i class="ri-search-line"></i>
+            </div>
+            <div
+              id="searchResults"
+              class="absolute left-0 right-0 top-full mt-2 bg-white rounded-lg shadow-lg overflow-hidden hidden"
+            >
+              <div class="p-2 border-b border-gray-100">
+                <div class="text-xs text-gray-500 mb-2">Popular Searches</div>
+                <div class="flex flex-wrap gap-2">
+                  <button
+                    class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full text-gray-700 transition-colors whitespace-nowrap"
+                  >
+                    NoiseCore Orpheus
+                  </button>
+                  <button
+                    class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full text-gray-700 transition-colors whitespace-nowrap"
+                  >
+                    Noise Cancelling
+                  </button>
+                  <button
+                    class="px-3 py-1 text-xs bg-gray-100 hover:bg-gray-200 rounded-full text-gray-700 transition-colors whitespace-nowrap"
+                  >
+                    Pro X
+                  </button>
+                </div>
+              </div>
+              <div
+                class="max-h-64 overflow-y-auto"
+                id="searchResultsList"
+              ></div>
+            </div>
+          </div>
+          <div
+            class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 transition-colors cursor-pointer"
+            id="userButton" role="button" tabindex="0" aria-label="Account"
+          >
+            <i class="ri-user-line"></i>
+          </div>
+          <div
+            class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 transition-colors cursor-pointer relative"
+            id="cartButton" role="button" tabindex="0" aria-label="Cart"
+          >
+            <i class="ri-shopping-cart-line"></i>
+            <span
+              class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-primary text-white text-xs flex items-center justify-center"
+              id="cartCount">0</span
+            >
+          </div>
+          <button
+            class="md:hidden w-10 h-10 flex items-center justify-center rounded-full bg-gray-100"
+            id="mobile-menu-button"
+          >
+            <i class="ri-menu-line"></i>
+          </button>
+        </div>
+      </div>
+      <div
+        class="md:hidden hidden bg-white py-4 px-4 shadow-lg"
+        id="mobile-menu"
+      >
+        <nav class="flex flex-col space-y-4">
+          <a href="#home" data-nav="home" class="text-primary font-medium">Home</a>
+          <a href="#products" data-nav="products" class="text-gray-600">Products</a>
+          <a href="#about" data-nav="about" class="text-gray-600">About</a>
+          <a href="#deals" data-nav="deals" class="text-gray-600">Deals</a>
+          <a href="#membership" data-nav="membership" class="text-gray-600">Membership</a>
+        </nav>
+      </div>
+    </header>
+    <section
+      id="home"
+      class="relative w-full h-[600px] bg-cover bg-center"
+      style="background-image: url('https://readdy.ai/api/search-image?query=premium%20audio%20headphones%20and%20earbuds%20on%20a%20sleek%20black%20surface%20with%20subtle%20lighting%2C%20minimalist%20aesthetic%2C%20high-end%20technology%2C%20inspired%20by%20Arctic%20Monkeys%20AM%20album%2C%20dark%20moody%20atmosphere%20with%20blue%20and%20purple%20accent%20lighting%2C%20professional%20product%20photography&width=1920&height=1080&seq=1&orientation=landscape');"
+    >
+      <div
+        class="absolute inset-0 bg-gradient-to-r from-black/70 to-transparent"
+      ></div>
+      <div class="container mx-auto px-4 h-full flex items-center">
+        <div class="w-full md:w-1/2 text-white z-10">
+          <h1 class="text-4xl md:text-6xl font-bold mb-4">
+            Experience Sound Like Never Before
+          </h1>
+          <p class="text-lg md:text-xl mb-8">
+            Discover our premium noise-canceling technology that delivers
+            crystal clear audio for the ultimate immersive experience.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button
+              class="bg-white text-primary px-8 py-3 rounded-button font-medium hover:bg-gray-100 transition-colors whitespace-nowrap"
+            >
+              Shop Now
+            </button>
+            <button
+              class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-button font-medium hover:bg-white/10 transition-colors whitespace-nowrap"
+            >
+              Learn More
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="products" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">Museus Audio Series</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden product-card group" data-product="orpheus"
+          >
+            <div class="relative">
+              <img
+                src="https://readdy.ai/api/search-image?query=premium%20over-ear%20headphones%20with%20sleek%20black%20design%2C%20high-quality%20materials%2C%20minimalist%20aesthetic%2C%20professional%20product%20photography%20on%20a%20clean%20white%20background%2C%20studio%20lighting&width=500&height=500&seq=2&orientation=squarish"
+                alt="NoiseCore Pro X Headphones"
+                class="w-full h-64 object-cover object-top"
+              />
+              <div
+                class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
+              >
+                <button
+                  class="bg-white text-primary px-6 py-2 rounded-button font-medium hover:bg-gray-100 transition-colors quick-view opacity-0 whitespace-nowrap"
+                >
+                  Quick View
+                </button>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-start mb-2">
+                <h3 class="text-lg font-semibold">NoiseCore Orpheus</h3>
+                <span class="text-lg font-bold">$299.99</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-3">
+                Inspired by the legendary Orpheus, whose melodies could charm gods and nature alike, the NoiseCore Orpheus delivers an unparalleled listening experience. With precision sound and active noise-cancelling technology, every note is clear, deep, and captivating—immerse yourself in a symphony of pure audio bliss.
+
+
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(128)</span>
+                </div>
+                <button
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-primary hover:bg-gray-200 transition-colors"
+                >
+                  <i class="ri-shopping-cart-line"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden product-card group" data-product="apollo"
+          >
+            <div class="relative">
+              <img
+                src="https://readdy.ai/api/search-image?query=modern%20wireless%20earbuds%20with%20charging%20case%2C%20sleek%20black%20design%2C%20high-quality%20materials%2C%20minimalist%20aesthetic%2C%20professional%20product%20photography%20on%20a%20clean%20white%20background%2C%20studio%20lighting&width=500&height=500&seq=3&orientation=squarish"
+                alt="NoiseCore Air Buds"
+                class="w-full h-64 object-cover object-top"
+              />
+              <div
+                class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
+              >
+                <button
+                  class="bg-white text-primary px-6 py-2 rounded-button font-medium hover:bg-gray-100 transition-colors quick-view opacity-0 whitespace-nowrap"
+                >
+                  Quick View
+                </button>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-start mb-2">
+                <h3 class="text-lg font-semibold">NoiseCore Apollo</h3>
+                <span class="text-lg font-bold">$149.99</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-3">
+                Apollo, the god of music and harmony, is embodied in the NoiseCore Apollo. Experience sound that transcends—crystal-clear, balanced, and vibrant. Perfectly crafted for those who demand excellence in every beat, this headphone is a masterpiece in both form and function Wireless Earbuds with ANC.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-line"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(94)</span>
+                </div>
+                <button
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-primary hover:bg-gray-200 transition-colors"
+                >
+                  <i class="ri-shopping-cart-line"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden product-card group" data-product="hermes"
+          >
+            <div class="relative">
+              <img
+                src="https://readdy.ai/api/search-image?query=premium%20portable%20bluetooth%20speaker%20with%20sleek%20design%2C%20water%20resistant%2C%20high-quality%20materials%2C%20minimalist%20aesthetic%2C%20professional%20product%20photography%20on%20a%20clean%20white%20background%2C%20studio%20lighting&width=500&height=500&seq=4&orientation=squarish"
+                alt="NoiseCore Pulse Speaker"
+                class="w-full h-64 object-cover object-top"
+              />
+              <div
+                class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
+              >
+                <button
+                  class="bg-white text-primary px-6 py-2 rounded-button font-medium hover:bg-gray-100 transition-colors quick-view opacity-0 whitespace-nowrap"
+                >
+                  Quick View
+                </button>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-start mb-2">
+                <h3 class="text-lg font-semibold">NoiseCore Hermes</h3>
+                <span class="text-lg font-bold">$199.99</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-3">
+                With the swift grace of Hermes, the NoiseCore Hermes speaker delivers powerful, dynamic sound wherever you go. Its lightweight, portable design ensures that every beat follows you, while its rich sound quality makes it the perfect companion for any adventure—big or small.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(76)</span>
+                </div>
+                <button
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-primary hover:bg-gray-200 transition-colors"
+                >
+                  <i class="ri-shopping-cart-line"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden product-card group" data-product="euterpe"
+          >
+            <div class="relative">
+              <img
+                src="https://readdy.ai/api/search-image?query=premium%20studio%20monitor%20headphones%20with%20professional%20design%2C%20high-quality%20materials%2C%20minimalist%20aesthetic%2C%20professional%20product%20photography%20on%20a%20clean%20white%20background%2C%20studio%20lighting&width=500&height=500&seq=5&orientation=squarish"
+                alt="NoiseCore Studio Monitor"
+                class="w-full h-64 object-cover object-top"
+              />
+              <div
+                class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
+              >
+                <button
+                  class="bg-white text-primary px-6 py-2 rounded-button font-medium hover:bg-gray-100 transition-colors quick-view opacity-0 whitespace-nowrap"
+                >
+                  Quick View
+                </button>
+              </div>
+            </div>
+            <div class="p-4">
+              <div class="flex justify-between items-start mb-2">
+                <h3 class="text-lg font-semibold">NoiseCore Euterpe</h3>
+                <span class="text-lg font-bold">$249.99</span>
+              </div>
+              <p class="text-gray-600 text-sm mb-3">
+                Euterpe, the muse of music, inspires the NoiseCore Euterpe earbuds. Designed for those who seek harmony in every note, these wireless earbuds with Active Noise Cancelling (ANC) technology offer a rich, immersive experience—an oasis of sound, free from the distractions of the world around you.
+              </p>
+              <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                  <div class="flex text-yellow-400">
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-fill"></i>
+                    <i class="ri-star-half-fill"></i>
+                  </div>
+                  <span class="text-gray-500 text-sm ml-1">(52)</span>
+                </div>
+                <button
+                  class="w-10 h-10 flex items-center justify-center rounded-full bg-gray-100 text-primary hover:bg-gray-200 transition-colors"
+                >
+                  <i class="ri-shopping-cart-line"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-12">
+          <button
+            class="bg-primary text-white px-8 py-3 rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap"
+          >
+            View All Products
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="about" class="py-16">
+      <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="w-full md:w-1/2">
+            <h2 class="text-3xl font-bold mb-6">Immerse Yourself in the Pure Sound of Polyhymnia</h2>
+            <p class="text-gray-600 mb-8">
+              Our advanced noise-canceling technology filters out unwanted
+              background noise, allowing you to immerse yourself in pure,
+              uninterrupted sound. Whether you're commuting, working, or
+              relaxing, Noisecore delivers With our cutting-edge noise-canceling technology, the world fades away, leaving only the beauty of unblemished sound. Whether you're on the go, working, or unwinding, NoiseCore wraps you in crystal-clear audio, bringing every note, every beat, to vibrant life. Let the music speak to your soul undisturbed, uninterrupted, pure!
+
+              .
+            </p>
+            <div class="sound-wave mb-8">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-4">
+              <button
+                class="bg-primary text-white px-8 py-3 rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap"
+              >
+                Discover Technology
+              </button>
+              <button
+                class="bg-white border border-gray-300 text-gray-700 px-8 py-3 rounded-button font-medium hover:bg-gray-50 transition-colors whitespace-nowrap"
+              >
+                Watch Demo
+              </button>
+            </div>
+          </div>
+          <div class="w-full md:w-1/2">
+            <img
+              src="https://static.readdy.ai/image/8d785d43a04253e16adbc8d74b71e49d/a274495baff878a83398d7e4f4fe5f88.jpeg"
+              alt="Sound Experience"
+              class="w-full h-auto rounded-lg shadow-xl"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Membership Section -->
+    <section id="membership" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-4">Membership Plans</h2>
+        <p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+          Join our membership program and unlock exclusive benefits, early
+          access to new products, and special discounts.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Free Plan -->
+          <div class="bg-white rounded-lg shadow-md p-8 membership-card">
+            <h3 class="text-xl font-bold mb-2">Audio Free</h3>
+            <p class="text-gray-500 mb-6">
+              Basic features for casual listeners
+            </p>
+            <div class="text-4xl font-bold mb-6">
+              $0 <span class="text-sm font-normal text-gray-500">/month</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600">Standard audio quality</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600">Basic product support</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600">Newsletter updates</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-gray-300 mt-0.5"
+                >
+                  <i class="ri-close-line"></i>
+                </div>
+                <span class="ml-3 text-gray-400">Early access to products</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-gray-300 mt-0.5"
+                >
+                  <i class="ri-close-line"></i>
+                </div>
+                <span class="ml-3 text-gray-400">Exclusive discounts</span>
+              </li>
+            </ul>
+            <button
+              class="w-full bg-white border border-primary text-primary px-6 py-3 rounded-button font-medium hover:bg-primary/5 transition-colors whitespace-nowrap"
+            >
+              You are now!
+            </button>
+          </div>
+          <div
+            class="bg-primary text-white rounded-lg shadow-md p-8 membership-card relative"
+          >
+            <div
+              class="absolute top-0 right-0 bg-yellow-400 text-primary text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg"
+            >
+              POPULAR
+            </div>
+            <h3 class="text-xl font-bold mb-2">Audio Pro</h3>
+            <p class="text-gray-300 mb-6">
+              Advanced features for music enthusiasts
+            </p>
+            <div class="text-4xl font-bold mb-6">
+              $10 <span class="text-sm font-normal text-gray-300">/month</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-yellow-400 mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3">High-definition audio quality</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-yellow-400 mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3">Priority customer support</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-yellow-400 mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3">Early access to new products</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-yellow-400 mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3">10% discount on all purchases</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-gray-400 mt-0.5"
+                >
+                  <i class="ri-close-line"></i>
+                </div>
+                <span class="ml-3 text-gray-400"
+                  >Exclusive audiophile events</span
+                >
+              </li>
+            </ul>
+            <div class="flex items-center justify-between mb-6">
+              <span>Monthly billing</span>
+              <label class="toggle-switch">
+                <input type="checkbox" id="pro-billing-toggle" />
+                <span class="toggle-slider"></span>
+              </label>
+              <span>Annual billing</span>
+            </div>
+            <button
+              class="w-full bg-white text-primary px-6 py-3 rounded-button font-medium hover:bg-gray-100 transition-colors whitespace-nowrap"
+            >
+              Join Pro
+            </button>
+            <p class="text-center text-sm mt-3 text-gray-300">
+              Save $40 with annual billing
+            </p>
+          </div>
+          <div class="bg-white rounded-lg shadow-md p-8 membership-card">
+            <h3 class="text-xl font-bold mb-2">Audiophile</h3>
+            <p class="text-gray-500 mb-6">Premium features for audio experts</p>
+            <div class="text-4xl font-bold mb-6">
+              $50 <span class="text-sm font-normal text-gray-500">/month</span>
+            </div>
+            <ul class="space-y-3 mb-8">
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600">Ultra HD lossless audio</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600">24/7 dedicated support</span>
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600"
+                  >VIP early access to products</span
+                >
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600"
+                  >20% discount on all purchases</span
+                >
+              </li>
+              <li class="flex items-start">
+                <div
+                  class="w-5 h-5 flex items-center justify-center text-primary mt-0.5"
+                >
+                  <i class="ri-check-line"></i>
+                </div>
+                <span class="ml-3 text-gray-600"
+                  >Exclusive audiophile events</span
+                >
+              </li>
+            </ul>
+            <div class="flex items-center justify-between mb-6">
+              <span class="text-gray-600">Monthly billing</span>
+              <label class="toggle-switch">
+                <input type="checkbox" id="audiophile-billing-toggle" />
+                <span class="toggle-slider"></span>
+              </label>
+              <span class="text-gray-600">Annual billing</span>
+            </div>
+            <button
+              class="w-full bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap"
+            >
+              Join Audiophile
+            </button>
+            <p class="text-center text-sm mt-3 text-gray-500">
+              Save $200 with annual billing
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="deals" class="py-16">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-12">Latest Deals</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col md:flex-row" data-product="apollo-x"
+          >
+            <div class="w-full md:w-2/5">
+              <img
+                src="https://readdy.ai/api/search-image?query=premium%20wireless%20earbuds%20with%20charging%20case%2C%20sleek%20black%20design%20on%20a%20dark%20background%20with%20subtle%20blue%20lighting%2C%20minimalist%20aesthetic%2C%20professional%20product%20photography&width=400&height=500&seq=7&orientation=portrait"
+                alt="NoiseCore Air Buds Pro"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div class="w-full md:w-3/5 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center mb-3">
+                  <span
+                    class="bg-red-500 text-white text-xs font-bold px-2 py-1 rounded"
+                    >SALE</span
+                  >
+                  <span class="ml-2 text-gray-500 text-sm">Ends in 3 days</span>
+                </div>
+                <h3 class="text-xl font-bold mb-2">NoiseCore Apollo X</h3>
+                <p class="text-gray-600 mb-4">
+                    Experience the Pinnacle of Sound
+
+                    Inspired by Apollo, the god of music and harmony, the NoiseCore Apollo X delivers premium sound that transcends expectations. With cutting-edge active noise cancellation, every note is pure, every melody vivid—isolated from the world around you. Enjoy 30 hours of uninterrupted audio bliss, whether you're on a journey or simply unwinding. Let the music flow through you, in perfect harmony, wherever life takes you.
+                </p>
+                <div class="flex items-center mb-4">
+                  <span class="text-2xl font-bold">$129.99</span>
+                  <span class="ml-3 text-lg text-gray-500 line-through"
+                    >$199.99</span
+                  >
+                  <span class="ml-3 text-green-500 font-medium">35% OFF</span>
+                </div>
+              </div>
+              <button
+                class="bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap"
+              >
+                Shop Now
+              </button>
+            </div>
+          </div>
+          <!-- Deal 2 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col md:flex-row" data-product="orpheus-x"
+          >
+            <div class="w-full md:w-2/5">
+              <img
+                src="https://readdy.ai/api/search-image?query=premium%20over-ear%20headphones%20with%20sleek%20black%20design%20on%20a%20dark%20background%20with%20subtle%20blue%20lighting%2C%20minimalist%20aesthetic%2C%20professional%20product%20photography&width=400&height=500&seq=8&orientation=portrait"
+                alt="NoiseCore Pro X Limited Edition"
+                class="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div class="w-full md:w-3/5 p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center mb-3">
+                  <span
+                    class="bg-purple-500 text-white text-xs font-bold px-2 py-1 rounded"
+                    >LIMITED</span
+                  >
+                  <span class="ml-2 text-gray-500 text-sm"
+                    >Only 50 units left</span
+                  >
+                </div>
+                <h3 class="text-xl font-bold mb-2">
+                  NoiseCore Orpheus X
+                </h3>
+                <p class="text-gray-600 mb-4">
+                  Our flagship headphones 
+                  Step into a world where music becomes an experience. Inspired by Orpheus, the legendary bard whose melodies moved both gods and nature, NoiseCore Orpheus X is our flagship masterpiece. With unrivaled clarity, deep bass, and precision sound, these headphones deliver an audio journey like no other. Every note is a symphony, every beat a work of art—crafted for those who demand perfection. Immerse yourself in sound, elevate your senses, and feel the music come alive.
+
+
+                </p>
+                <div class="flex items-center mb-4">
+                  <span class="text-2xl font-bold">$249.99</span>
+                  <span class="ml-3 text-lg text-gray-500 line-through"
+                    >$349.99</span
+                  >
+                  <span class="ml-3 text-green-500 font-medium">28% OFF</span>
+                </div>
+              </div>
+              <button
+                class="bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap"
+              >
+                Shop Now
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-12">
+          <button
+            class="bg-white border border-gray-300 text-gray-700 px-8 py-3 rounded-button font-medium hover:bg-gray-50 transition-colors whitespace-nowrap"
+          >
+            View All Deals
+          </button>
+        </div>
+      </div>
+    </section>
+    <section id="newsletter" class="py-16 bg-gray-50">
+      <div class="container mx-auto px-4">
+        <div class="max-w-3xl mx-auto text-center">
+          <h2 class="text-3xl font-bold mb-4">Stay in the Harmonia!</h2>
+          <p class="text-gray-600 mb-8">
+            Subscribe to our newsletter to receive updates on new products,
+            exclusive deals, and audio tips.
+          </p>
+          <form id="newsletterForm" class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+            <input
+              type="email"
+              name="email"
+              required
+              placeholder="Your email address"
+              class="flex-1 px-4 py-3 rounded-button border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary/20 text-sm"
+            />
+            <button
+              type="submit"
+              class="bg-primary text-white px-6 py-3 rounded-button font-medium hover:bg-primary/90 transition-colors whitespace-nowrap"
+            >
+              Subscribe
+            </button>
+          </form>
+          <p class="text-gray-500 text-sm mt-4">
+            By subscribing, you agree to receive marketing emails from
+            Noisecore. You can unsubscribe at any time.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-16 pb-8">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+          <div>
+            <a
+              href="#"
+              id="footerLogo"
+              class="text-3xl font-sans font-bold tracking-tighter uppercase mb-6 block"
+              style="letter-spacing: -0.05em;"
+              >NOISECORE</a
+            >
+            <p class="text-gray-300 mb-6">
+              Experience sound like never before with our premium audio
+              technology products.
+            </p>
+            <div class="flex space-x-4">
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+              >
+                <i class="ri-facebook-fill text-white"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+              >
+                <i class="ri-twitter-x-fill text-white"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+              >
+                <i class="ri-instagram-fill text-white"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors"
+              >
+                <i class="ri-youtube-fill text-white"></i>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold mb-6">Products</h3>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Headphones</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Earbuds</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Speakers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Accessories</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >New Releases</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold mb-6">Support</h3>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Contact Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >FAQs</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Warranty</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Shipping</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Returns</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-lg font-bold mb-6">Company</h3>
+            <ul class="space-y-3">
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >About Us</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Careers</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Press</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="text-gray-300 hover:text-white transition-colors"
+                  >Terms of Service</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center"
+        >
+          <p class="text-gray-300 text-sm mb-4 md:mb-0">
+            © 2026 Noisecore. All rights reserved.
+          </p>
+          <div class="flex items-center space-x-4">
+            <div class="flex items-center text-gray-300">
+              <i class="ri-visa-fill text-2xl"></i>
+            </div>
+            <div class="flex items-center text-gray-300">
+              <i class="ri-mastercard-fill text-2xl"></i>
+            </div>
+            <div class="flex items-center text-gray-300">
+              <i class="ri-paypal-fill text-2xl"></i>
+            </div>
+            <div class="flex items-center text-gray-300">
+              <i class="ri-apple-fill text-2xl"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/logoScroll.js"></script>
+    <script src="js/program.js"></script>
+    <script src="js/membershipToggle.js"></script>
+    <script src="js/productInteraction.js"></script>
+  </body>
+</html>
